@@ -1,0 +1,11 @@
+MDPI and ACS Style
+Xu, Y.; Otsuka, S.; Nakagawa, S. Diffusion Inverse Filtering: Enhancing Functional Connectivity-Based Pattern Recognition by Counteracting Spatial Smoothing. Brain Sci. 2026, 16, 869. https://doi.org/10.3390/brainsci16080869
+
+AMA Style
+Xu Y, Otsuka S, Nakagawa S. Diffusion Inverse Filtering: Enhancing Functional Connectivity-Based Pattern Recognition by Counteracting Spatial Smoothing. Brain Sciences. 2026; 16(8):869. https://doi.org/10.3390/brainsci16080869
+
+Chicago/Turabian Style
+Xu, Yuzeng, Sho Otsuka, and Seiji Nakagawa. 2026. "Diffusion Inverse Filtering: Enhancing Functional Connectivity-Based Pattern Recognition by Counteracting Spatial Smoothing" Brain Sciences 16, no. 8: 869. https://doi.org/10.3390/brainsci16080869
+
+APA Style
+Xu, Y., Otsuka, S., & Nakagawa, S. (2026). Diffusion Inverse Filtering: Enhancing Functional Connectivity-Based Pattern Recognition by Counteracting Spatial Smoothing. Brain Sciences, 16(8), 869. https://doi.org/10.3390/brainsci16080869
