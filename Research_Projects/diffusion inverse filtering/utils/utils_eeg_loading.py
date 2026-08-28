@@ -34,7 +34,7 @@ def read_eeg_original_dataset(dataset, identifier=None, object_type='pandas_data
     import os
     
     # Valid options
-    valid_datasets = ['SEED', 'DREAMER', 'DEAP']
+    valid_datasets = ['SEED', 'DREAMER']
     valid_object_types = ['pandas_dataframe', 'numpy_array', 'mne', 'fif', 'dat']
     
     # Normalize inputs
@@ -67,9 +67,6 @@ def read_eeg_original_dataset(dataset, identifier=None, object_type='pandas_data
         elif dataset == 'DREAMER':
             path_file = os.path.join(base_path, 'DREAMER.mat')
             eeg = utils_basic_reading.read_mat(path_file)['DREAMER']
-        elif dataset == 'DEAP':
-            path_file = os.path.join(base_path, 'Preprocessed_EEG', f'{identifier}.dat')
-            eeg = utils_basic_reading.read_dat(path_file)
         
         return eeg
     
@@ -193,7 +190,7 @@ def read_eeg_filtered(dataset, identifier, freq_band='joint', object_type='panda
     FileNotFoundError: If the expected file does not exist.
     """
     # Valid options
-    valid_datasets = ['SEED', 'DREAMER', 'DEAP']
+    valid_datasets = ['SEED', 'DREAMER']
     valid_bands = ['alpha', 'beta', 'gamma', 'delta', 'theta', 'joint']
     valid_object_types = ['pandas_dataframe', 'numpy_array', 'mne', 'fif']
     

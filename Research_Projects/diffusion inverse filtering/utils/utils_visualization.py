@@ -5,7 +5,6 @@ Created on Thu Feb 27 18:02:23 2025
 @author: usouu
 """
 
-import os
 import numpy as np
 
 import seaborn as sns

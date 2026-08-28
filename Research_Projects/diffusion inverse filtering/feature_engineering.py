@@ -136,7 +136,7 @@ def filter_eeg_and_save_batch(dataset, subject_range, experiment_range=None, ver
     # Normalize parameters
     dataset = dataset.upper()
 
-    valid_dataset = ['SEED', 'DEAP', 'DREAMER']
+    valid_dataset = ['SEED', 'DREAMER']
     if dataset not in valid_dataset:
         raise ValueError(f"{dataset} is not a valid dataset. Valid datasets are: {valid_dataset}")
 
@@ -181,7 +181,7 @@ def compute_fc_matrices_batch(dataset, subject_range=range(1, 2), experiment_ran
     feature = feature.lower()
     band = band.lower()
 
-    valid_datasets = {'SEED', 'DREAMER', 'DEAP'}
+    valid_datasets = {'SEED', 'DREAMER'}
     valid_features = {'pcc', 'plv', 'mi', 'pli', 'wpli'}
     valid_bands = {'joint', 'theta', 'delta', 'alpha', 'beta', 'gamma'}
 
@@ -205,9 +205,6 @@ def compute_fc_matrices_batch(dataset, subject_range=range(1, 2), experiment_ran
 
     if dataset == 'SEED': 
         sampling_rate = 200
-        experiments = experiment_range
-    elif dataset == 'DEAP': 
-        sampling_rate = 128
         experiments = experiment_range
     elif dataset == 'DREAMER':
         sampling_rate = 128
